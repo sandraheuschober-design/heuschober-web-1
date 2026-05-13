@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Sandra Heuschober – 5R</title>
+</head>
+<body style="background-color: blue;">
+  <h1>Sandra Heuschober – 5R</h1>
+  <h2>Persönliche Daten</h2>
+  <p>Geburtsdatum: 19.08.2009<br>
+     Lieblingsfarbe: Blau
+  </p>
+  <h2>Meine Lieblingsfächer</h2>
+ <ol>
+    <li>Religion</li>
+    <li>Spanisch</li>
+    <li>Biologie</li>
+  </ol>
+  <h2>Meine Hobbys</h2>
+  <ul id="liste-hobbys"></ul>
+  <h2>Freies Bild</h2>
+  <img src="[via.placeholder.com](https://via.placeholder.com/200)" alt="Freies Bild">
+  <script>
+    const hobbys = ["Lesen", "reiten", "Mopedfahren", "Sandra Heuschober"];
+    const liste = document.getElementById("liste-hobbys");
+    hobbys.forEach(h => {
+      let li = document.createElement("li");
+      li.textContent = h;
+      liste.appendChild(li);
+});
+  </script>
+</body>
+</html>      
